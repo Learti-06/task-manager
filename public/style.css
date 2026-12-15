@@ -28,6 +28,14 @@ header {
     margin-bottom: 30px;
 }
 
+.school-logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
 header h1 {
     color: #2563eb;
     margin-bottom: 10px;
